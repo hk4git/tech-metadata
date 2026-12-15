@@ -1,3 +1,6 @@
+# Teams App
+- https://github.com/microsoft/teams.ts
+  
 ## TeamsApp: Capabilities: {Tabs, Bots, Connectors, Messaging Extensions} 
 Materials: https://www.youtube.com/watch?v=kruUnaZgQaY
 
